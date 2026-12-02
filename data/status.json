@@ -528,11 +528,12 @@
       "built_rev": 0
     },
     "jmwylsssz8dk": {
-      "state": "uploading",
-      "pct": 90,
+      "state": "done",
+      "pct": 100,
       "msg": "",
       "date": "2026-12-03",
-      "updated": "2026-12-03 00:10:03"
+      "updated": "2026-12-03 00:10:07",
+      "built_rev": 0
     }
   }
 }
