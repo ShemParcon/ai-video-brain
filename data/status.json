@@ -496,11 +496,12 @@
       "built_rev": 0
     },
     "jmwylssszxdm": {
-      "state": "uploading",
-      "pct": 90,
+      "state": "done",
+      "pct": 100,
       "msg": "",
       "date": "2026-12-03",
-      "updated": "2026-12-03 00:09:01"
+      "updated": "2026-12-03 00:09:05",
+      "built_rev": 0
     },
     "jmwylsssza6w": {
       "state": "queued",
