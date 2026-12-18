@@ -1,10 +1,10 @@
 {
   "run": {
-    "state": "finished",
-    "date": "2026-12-18",
+    "state": "running",
+    "date": "2026-12-19",
     "total": 0,
-    "message": "0 done, 0 failed",
-    "updated": "2026-12-18 07:30:00"
+    "message": "making 0 video(s)",
+    "updated": "2026-12-19 07:30:48"
   },
   "items": {
     "jmwk49sccs5j": {
